@@ -28,6 +28,7 @@ export function Nav({ page = 'home' }) {
         <span>See Portfolio</span>
         <span className="portfolio-note">Explore a few of my featured projects, and find the contact form at the bottom.</span>
       </a>
+      {page === 'home' && <a className="assignment-link" href="https://aadi-eee.github.io/webprogramming/">Back to All Assignments</a>}
     </div>
   )
 }

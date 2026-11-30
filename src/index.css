@@ -100,6 +100,17 @@ h1 .script { font-size: 1.2em; color: var(--maroon); }
   line-height: 1.35;
   text-align: center;
 }
+.assignment-link {
+  display: inline-block;
+  padding: 5px 12px;
+  border: 1px dashed var(--ink);
+  border-radius: 99px;
+  background: var(--butter-soft);
+  color: var(--brown);
+  font-size: .78rem;
+  text-decoration: none;
+}
+.assignment-link:hover { background: var(--brown); color: var(--paper); }
 
 .site [id] {
   scroll-margin-top: 24px;
