@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 
 export const REPO = 'https://github.com/aadi-eee/react-forms'          // change to your repo
-export const PORTFOLIO = 'https://aadi-eee.github.io/webprogramming/week10/digitalportfolio.html#projects'       // change to your portfolio
+export const PORTFOLIO = 'https://aadi-eee.github.io/webprogramming/week10/digitalportfolio.html#contact'       // change to your portfolio
 
 const scrollTo = id => e => {
   e.preventDefault()
@@ -9,6 +9,14 @@ const scrollTo = id => e => {
 }
 
 export function Nav({ page = 'home' }) {
+  if (page === 'register') {
+    return (
+      <div className="section-links">
+        <Link className="cta" to="/">Back to Exercises</Link>
+      </div>
+    )
+  }
+
   return (
     <div className="section-links">
       {page !== 'home' && <Link className="cta" to="/">Back to Exercises</Link>}
@@ -16,7 +24,10 @@ export function Nav({ page = 'home' }) {
       {page !== 'profile' && <Link className="cta" to="/profile">See Student Profile Editor</Link>}
       {page !== 'challenge' && <Link className="cta" to="/challenge">See Feedback Form</Link>}
       {page !== 'register' && <Link className="cta" to="/register">See Multi-Step Registration</Link>}
-      <a className="cta" href={PORTFOLIO} target="_blank" rel="noreferrer">See Portfolio</a>
+      <div className="portfolio-cta">
+        <a className="cta" href={PORTFOLIO} target="_blank" rel="noreferrer">See Portfolio</a>
+        <p className="portfolio-note">Explore a few of my featured projects, and find the contact form at the bottom.</p>
+      </div>
     </div>
   )
 }
