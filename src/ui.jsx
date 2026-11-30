@@ -3,24 +3,44 @@ import { Link } from 'react-router-dom'
 export const REPO = 'https://github.com/aadi-eee/react-forms'          // change to your repo
 export const PORTFOLIO = 'https://aadi-eee.github.io/portfolio/#projects'       // change to your portfolio
 
-export function Nav({ home }) {
+const scrollTo = id => e => {
+  e.preventDefault()
+  document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+}
+
+export function Nav({ page = 'home' }) {
+  if (page === 'challenge' || page === 'profile') {
+    return (
+      <div className="section-links">
+        <Link className="cta" to="/">Back to Exercises</Link>
+      </div>
+    )
+  }
+
   return (
     <div className="section-links">
-      {home
-        ? <Link className="cta" to="/profile">See Student Profile Editor</Link>
-        : <Link className="cta" to="/">Back to Exercises</Link>}
-      {home && <a className="cta" href="#challenge">See Practice Challenge</a>}
-      <a className="cta" href={REPO} target="_blank" rel="noreferrer">See Code</a>
+      {page !== 'home' && <Link className="cta" to="/">Back to Exercises</Link>}
+      {page === 'home' && <a className="cta" href="#e1" onClick={scrollTo('e1')}>See Practice Challenge</a>}
+      {page !== 'profile' && <Link className="cta" to="/profile">See Student Profile Editor</Link>}
+      {page !== 'challenge' && <Link className="cta" to="/challenge">See Course Feedback Form</Link>}
       <a className="cta" href={PORTFOLIO} target="_blank" rel="noreferrer">See Portfolio</a>
     </div>
   )
 }
 
-export const Card = ({ id, icon, title, task, children }) => (
+export const Card = ({ id, icon, title, task, code, children }) => (
   <section className="card" id={id}>
     <div className="card-head"><span className="badge">{icon}</span><h2>{title}</h2></div>
     <p className="card-text">{task}</p>
-    <div className="card-body">{children}</div>
+    <div className="card-body">
+      {children}
+      {code && (
+        <details className="example">
+          <summary>Show code</summary>
+          <pre><code>{code}</code></pre>
+        </details>
+      )}
+    </div>
   </section>
 )
 

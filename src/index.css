@@ -49,6 +49,22 @@ h1 {
   margin-bottom: 8px;
 }
 h1 .script { font-size: 1.2em; color: var(--maroon); }
+.challenge-pill {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 5px 12px;
+  vertical-align: middle;
+  background: var(--butter);
+  color: var(--maroon);
+  border: 1px dashed var(--ink);
+  border-radius: 99px;
+  font-family: inherit;
+  font-size: 0.38em;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  transform: rotate(-2deg);
+}
 .lead { color: var(--brown); margin-bottom: 28px; }
 
 .section-links {
