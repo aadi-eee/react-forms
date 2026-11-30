@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 
 export const REPO = 'https://github.com/aadi-eee/react-forms'          // change to your repo
-export const PORTFOLIO = 'hhttps://aadi-eee.github.io/portfolio/#projects'       // change to your portfolio
+export const PORTFOLIO = 'https://aadi-eee.github.io/portfolio/#projects'       // change to your portfolio
 
 export function Nav({ home }) {
   return (
