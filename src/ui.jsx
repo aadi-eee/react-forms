@@ -24,10 +24,10 @@ export function Nav({ page = 'home' }) {
       {page !== 'profile' && <Link className="cta" to="/profile">See Student Profile Editor</Link>}
       {page !== 'challenge' && <Link className="cta" to="/challenge">See Feedback Form</Link>}
       {page !== 'register' && <Link className="cta" to="/register">See Multi-Step Registration</Link>}
-      <div className="portfolio-cta">
-        <a className="cta" href={PORTFOLIO} target="_blank" rel="noreferrer">See Portfolio</a>
-        <p className="portfolio-note">Explore a few of my featured projects, and find the contact form at the bottom.</p>
-      </div>
+      <a className="cta portfolio-cta" href={PORTFOLIO} target="_blank" rel="noreferrer">
+        <span>See Portfolio</span>
+        <span className="portfolio-note">Explore a few of my featured projects, and find the contact form at the bottom.</span>
+      </a>
     </div>
   )
 }
