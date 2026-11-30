@@ -23,7 +23,10 @@ export function Nav({ page = 'home' }) {
       {page === 'home' && <a className="cta" href="#e1" onClick={scrollTo('e1')}>See Practice Challenge</a>}
       {page !== 'profile' && <Link className="cta" to="/profile">See Student Profile Editor</Link>}
       {page !== 'challenge' && <Link className="cta" to="/challenge">See Course Feedback Form</Link>}
-      <a className="cta" href={PORTFOLIO} target="_blank" rel="noreferrer">See Portfolio</a>
+      <div className="portfolio-cta">
+        <a className="cta" href={PORTFOLIO} target="_blank" rel="noreferrer">See Portfolio</a>
+        <p className="portfolio-note">Explore a few of my featured projects, and find the contact form at the bottom.</p>
+      </div>
     </div>
   )
 }
