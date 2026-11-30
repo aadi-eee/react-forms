@@ -9,7 +9,7 @@ const scrollTo = id => e => {
 }
 
 export function Nav({ page = 'home' }) {
-  if (page === 'register') {
+  if (page === 'register' || page === 'profile' || page === 'challenge') {
     return (
       <div className="section-links">
         <Link className="cta" to="/">Back to Exercises</Link>
