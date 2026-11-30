@@ -95,6 +95,15 @@
   background: var(--butter-soft); border: 1px dashed var(--ink); border-radius: 99px;
 }
 .pill.on { background: var(--maroon); color: var(--paper); border: 1px solid var(--maroon); }
+.terms-pill { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+.terms-pill input {
+  position: static; inset: auto; flex: none; width: 16px; height: 16px;
+  margin: 0; opacity: 1; cursor: pointer; accent-color: var(--paper);
+}
+.win .terms-pill input {
+  width: 16px; height: 16px; min-width: 16px; padding: 0;
+  border: 0; border-radius: 3px; background: transparent;
+}
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
 
 .polaroid {
@@ -160,3 +169,32 @@
 .star input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
 .star:has(input:focus-visible) { outline: 3px solid var(--maroon); outline-offset: 2px; border-radius: 8px; }
 .rate-text { margin-left: 12px; color: var(--brown); }
+/* ---------- Multi-step registration ---------- */
+.stepper { display: flex; align-items: center; gap: 10px; list-style: none; margin: 0 0 6px; padding: 0; }
+.stepper li {
+  display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%;
+  background: var(--butter-soft); color: var(--brown); border: 1px dashed var(--ink);
+}
+.stepper li.on { background: var(--maroon); color: var(--paper); border: 1px solid var(--maroon); }
+.stepper li.cur { box-shadow: 0 0 0 4px var(--butter); }
+.step-title { font-weight: 400; font-size: 1.7rem; color: var(--maroon); margin: 4px 0 16px; padding: 0; border: 0; }
+.win-body .field { margin-bottom: 12px; }
+
+.meter { height: 10px; margin: 8px 0 4px; background: #fff; border: 1px solid var(--brown); border-radius: 99px; overflow: hidden; }
+.meter i { display: block; height: 100%; background: #d9534f; transition: width .25s, background .25s; }
+.meter i.lv2 { background: #f2b705; }
+.meter i.lv3 { background: #9bc53d; }
+.meter i.lv4 { background: #3a9d5d; }
+.register-newsletter { margin-top: 14px; }
+
+.review { display: grid; grid-template-columns: 120px 1fr; gap: 6px 14px; margin: 0 0 16px; }
+.review dt { color: var(--brown); }
+.review dd { margin: 0; overflow-wrap: anywhere; }
+
+.win-foot { justify-content: flex-end; }
+.ghost {
+  margin-right: auto; font: inherit; padding: 8px 22px; cursor: pointer;
+  background: var(--butter-soft); color: var(--ink); border: 1px dashed var(--ink); border-radius: 99px;
+}
+.ghost:hover:not(:disabled) { background: var(--brown); color: var(--paper); }
+.ghost:disabled { opacity: .45; cursor: not-allowed; }

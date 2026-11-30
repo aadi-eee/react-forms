@@ -3,6 +3,7 @@ import { Routes, Route } from 'react-router-dom'
 import { Nav, Card, Field } from './ui'
 import ProfileEditor from './ProfileEditor'
 import Feedback from './Feedback'
+import Register from './Register'
 import { E1, E2, E3 } from './code'
 
 function BioField() {
@@ -88,6 +89,7 @@ export default function App() {
       <Route path="/" element={<Home />} />
       <Route path="/profile" element={<ProfileEditor />} />
       <Route path="/challenge" element={<Feedback />} />
+      <Route path="/register" element={<Register />} />
     </Routes>
   )
 }
