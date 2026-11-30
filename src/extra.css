@@ -1,0 +1,25 @@
+/* Forms additions, same palette as index.css */
+.card-body textarea, .card-body select {
+  width: 100%; font: inherit; padding: 10px 16px; border: 1px solid var(--ink);
+  border-radius: 14px; background: #fff; color: var(--ink); margin-bottom: 8px;
+}
+.card-body input[type="radio"], .card-body input[type="checkbox"] { width: auto; margin: 0 8px 0 0; }
+.card-body input[type="file"] { border: 0; padding: 4px 0; background: none; }
+.field textarea, .field select { margin-bottom: 0; }
+.err { color: var(--maroon); font-size: .9rem; }
+.count { font-size: .9rem; color: var(--brown); margin: 0 0 8px; }
+.count.warn { color: #b00020; }
+.opt { display: flex; align-items: center; margin: 4px 0; cursor: pointer; }
+.opts { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.stars { color: #d9a400; letter-spacing: 2px; }
+.editor { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+.editor .site-card { text-align: left; }
+.avatar {
+  width: 72px; height: 72px; flex: none; border-radius: 50%; object-fit: cover;
+  background: var(--maroon); color: var(--paper); display: grid; place-items: center; font-size: 1.8rem;
+}
+.preview-top { display: flex; gap: 16px; align-items: center; margin-bottom: 10px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.tags .tag { margin: 0; }
+.tags button { all: unset; cursor: pointer; margin-left: 6px; color: var(--maroon); }
+@media (max-width: 820px) { .editor { grid-template-columns: 1fr; } }
